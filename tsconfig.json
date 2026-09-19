@@ -19,7 +19,7 @@
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
 
-    "types": ["chrome"]
+    "types": ["chrome", "node"]
   },
   "include": ["src", "*.config.ts", "vite.*.config.ts"]
 }

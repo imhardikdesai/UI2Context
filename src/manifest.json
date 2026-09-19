@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "ContextSnap",
+  "version": "0.1.0",
+  "description": "Convert webpage sections into compact, structured, AI-friendly context — no screenshots, no backend.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ContextSnap"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
